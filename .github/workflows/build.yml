@@ -23,7 +23,9 @@ jobs:
           java-version: '21'
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
+        with:
+          packages: 'platform-tools'
 
       - name: Accept Android SDK licenses
         run: yes | sdkmanager --licenses > /dev/null 2>&1 || true
@@ -45,14 +47,3 @@ jobs:
         shell: bash
         run: |
           if [ -f "SouthPlusWatchAndroid/app/build/outputs/apk/debug/app-debug.apk" ]; then
-            echo "path=SouthPlusWatchAndroid/app/build/outputs/apk/debug/app-debug.apk" >> "$GITHUB_OUTPUT"
-          else
-            echo "path=app/build/outputs/apk/debug/app-debug.apk" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Upload Debug APK artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: SouthPlusWatch-v3.1-debug-apk
-          path: ${{ steps.apk.outputs.path }}
-          if-no-files-found: error
