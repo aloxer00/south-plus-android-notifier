@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_canvas">#F1F5F9</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="border_card">#E2E8F0</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#64748B</color>
+
+    <color name="state_idle">#475569</color>
+    <color name="state_checking">#4338CA</color>
+    <color name="state_closed">#1D4ED8</color>
+    <color name="state_open">#059669</color>
+    <color name="state_changed">#D97706</color>
+    <color name="state_error">#DC2626</color>
+</resources>

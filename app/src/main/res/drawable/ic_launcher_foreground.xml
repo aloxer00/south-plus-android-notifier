@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Radar ring -->
+    <path
+        android:pathData="M54,28 A26,26 0 1,0 54,80 A26,26 0 1,0 54,28 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:fillColor="#00000000" />
+    <!-- Inner pulse dot -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M54,43 A11,11 0 1,0 54,65 A11,11 0 1,0 54,43 Z" />
+    <!-- Plus badge highlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51.5,48.5h5v11h-5z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48.5,51.5h11v5h-11z" />
+</vector>
