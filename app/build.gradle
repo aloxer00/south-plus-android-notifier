@@ -7,6 +7,10 @@ android {
     compileSdk 37
     buildToolsVersion '36.0.0'
 
+    // Project chỉ có code Java. AGP 9 mặc định bật "built-in Kotlin" nên vẫn tạo
+    // task :app:compileDebugKotlin; tắt đi để không còn task Kotlin nào chạy/fail.
+    enableKotlin = false
+
     defaultConfig {
         applicationId "com.southpluswatch"
         minSdk 26
